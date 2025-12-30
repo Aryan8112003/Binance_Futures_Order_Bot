@@ -1,0 +1,24 @@
+2025-12-30 16:39:43,241 - src.utils - INFO - Symbol validated: BTCUSDT
+2025-12-30 16:39:43,241 - src.utils - INFO - Side validated: BUY
+2025-12-30 16:39:43,241 - src.utils - INFO - Quantity validated: 0.01
+2025-12-30 16:39:43,241 - src.utils - INFO - Placing MARKET order - Symbol: BTCUSDT, Side: BUY, Details: {'quantity': '0.01', 'position_side': 'BOTH'}
+2025-12-30 16:39:43,241 - src.utils - ERROR - Order placement failed - Type: MARKET, Symbol: BTCUSDT, Error: API key and secret must be provided
+2025-12-30 16:39:44,459 - src.utils - INFO - Symbol validated: BTCUSDT
+2025-12-30 16:39:44,459 - src.utils - INFO - Side validated: BUY
+2025-12-30 16:39:44,459 - src.utils - INFO - Quantity validated: 0.1
+2025-12-30 16:39:44,459 - src.utils - INFO - TWAP Order - Symbol: BTCUSDT, Side: BUY, Total Qty: 0.1, Slices: 10, Duration: 60 minutes, Interval: 360.00 seconds
+2025-12-30 16:39:50,561 - src.utils - INFO - Symbol validated: BTCUSDT
+2025-12-30 16:39:50,561 - src.utils - INFO - Side validated: BUY
+2025-12-30 16:39:50,561 - src.utils - INFO - Quantity validated: 0.01
+2025-12-30 16:39:50,561 - src.utils - INFO - Price validated: 50000
+2025-12-30 16:39:50,561 - src.utils - INFO - Price validated: 49500
+2025-12-30 16:39:50,561 - src.utils - INFO - Time in force validated: GTC
+2025-12-30 16:39:50,561 - src.utils - ERROR - For BUY stop-limit: stop_price (49500) must be > limit_price (50000)
+2025-12-30 16:39:54,212 - src.utils - INFO - Symbol validated: BTCUSDT
+2025-12-30 16:39:54,212 - src.utils - INFO - Side validated: BUY
+2025-12-30 16:39:54,212 - src.utils - INFO - Quantity validated: 0.01
+2025-12-30 16:39:54,212 - src.utils - INFO - Price validated: 50000
+2025-12-30 16:39:54,212 - src.utils - INFO - Price validated: 50500
+2025-12-30 16:39:54,212 - src.utils - INFO - Time in force validated: GTC
+2025-12-30 16:39:54,212 - src.utils - INFO - Placing STOP-LIMIT order - Symbol: BTCUSDT, Side: BUY, Details: {'quantity': '0.01', 'price': '50000', 'stop_price': '50500', 'time_in_force': 'GTC', 'position_side': 'BOTH'}
+2025-12-30 16:39:54,212 - src.utils - ERROR - Order placement failed - Type: STOP-LIMIT, Symbol: BTCUSDT, Error: API key and secret must be provided
